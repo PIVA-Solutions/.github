@@ -2,12 +2,39 @@
   <img src="logo-piva-solutions-banner-720.png" width="420" alt="PIVA Solutions">
 </p>
 
-<p align="center"><strong>Soluções digitais para pequenos negócios.</strong></p>
+<p align="center"><strong>Soluções digitais sob medida para pequenos negócios.</strong></p>
 
-A PIVA Solutions desenvolve soluções digitais para empresas e profissionais que já possuem um negócio funcionando e querem construir ou melhorar sua presença digital — começando pela necessidade real do negócio e evoluindo a solução conforme a operação cresce.
+<p align="center">
+  <a href="https://wa.me/5511912418550"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-(11)%2091241--8550-22c1f7?style=flat-square&labelColor=0c131c"></a>
+  <a href="mailto:contato@pivasolutions.com.br"><img alt="E-mail" src="https://img.shields.io/badge/e--mail-contato%40pivasolutions.com.br-22c1f7?style=flat-square&labelColor=0c131c"></a>
+  <a href="https://instagram.com/pivasolutionss"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-%40pivasolutionss-22c1f7?style=flat-square&labelColor=0c131c"></a>
+</p>
 
-**Sites e Landing Pages** · **Sistemas Web** · **Automações** · **Computer Performance**
+---
 
-Diagnóstico → Escopo → Desenvolvimento → Validação → Entrega
+A PIVA Solutions desenvolve sites, landing pages, sistemas e automações pensados a partir das necessidades reais de cada negócio.
 
-[Site](https://pivasolutions.com.br) · [WhatsApp](https://wa.me/5511912418550) · [E-mail](mailto:contato@pivasolutions.com.br) · [Instagram](https://instagram.com/pivasolutionss)
+Nosso foco é ajudar empresas e profissionais que já possuem uma operação funcionando, mas precisam construir ou melhorar sua presença digital.
+
+## O que fazemos
+
+| | |
+|---|---|
+| **Sites e Landing Pages** | Páginas e experiências digitais sob medida para apresentar negócios, serviços e produtos de forma profissional. |
+| **Sistemas Web** | Soluções mais estruturadas quando a operação passa a exigir mais do que uma página institucional. |
+| **Automações** | Integrações e automações quando existe uma necessidade operacional real. |
+| **Computer Performance** | Configuração, organização e otimização lógica de computadores. Somente softwares e licenças legítimas; reparo físico de hardware não faz parte desse serviço. |
+
+## Como trabalhamos
+
+**Diagnóstico** → **Escopo** → **Desenvolvimento** → **Validação** → **Entrega**
+
+Não encaixamos todos os negócios na mesma solução. Primeiro entendemos o problema; depois definimos uma solução proporcional à necessidade atual. E, quando o negócio cresce, a tecnologia pode crescer junto.
+
+## Repositório público
+
+[`piva-solutions`](https://github.com/PIVA-Solutions/piva-solutions) — código do site institucional.
+
+## Contato
+
+[WhatsApp](https://wa.me/5511912418550) · [contato@pivasolutions.com.br](mailto:contato@pivasolutions.com.br) · [Instagram](https://instagram.com/pivasolutionss)
