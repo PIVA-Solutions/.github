@@ -5,6 +5,7 @@
 <p align="center"><strong>Soluções digitais sob medida para pequenos negócios.</strong></p>
 
 <p align="center">
+  <a href="https://pivasolutions.com.br"><img alt="Site" src="https://img.shields.io/badge/site-pivasolutions.com.br-22c1f7?style=flat-square&labelColor=0c131c"></a>
   <a href="https://wa.me/5511912418550"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-(11)%2091241--8550-22c1f7?style=flat-square&labelColor=0c131c"></a>
   <a href="mailto:contato@pivasolutions.com.br"><img alt="E-mail" src="https://img.shields.io/badge/e--mail-contato%40pivasolutions.com.br-22c1f7?style=flat-square&labelColor=0c131c"></a>
   <a href="https://instagram.com/pivasolutionss"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-%40pivasolutionss-22c1f7?style=flat-square&labelColor=0c131c"></a>
@@ -37,4 +38,4 @@ Não encaixamos todos os negócios na mesma solução. Primeiro entendemos o pro
 
 ## Contato
 
-[WhatsApp](https://wa.me/5511912418550) · [contato@pivasolutions.com.br](mailto:contato@pivasolutions.com.br) · [Instagram](https://instagram.com/pivasolutionss)
+[pivasolutions.com.br](https://pivasolutions.com.br) · [WhatsApp](https://wa.me/5511912418550) · [contato@pivasolutions.com.br](mailto:contato@pivasolutions.com.br) · [Instagram](https://instagram.com/pivasolutionss)
