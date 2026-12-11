@@ -69,6 +69,8 @@ Nosso foco é ajudar empresas e profissionais que já possuem uma operação fun
 
 **Homologação publicada.** Funil para evento do mercado do futebol com página de inscrição, formulário e painel de acompanhamento.
 
+Nos testes de ponta a ponta com Playwright, **42/42 verificações passaram** no funil de inscrição e no painel, em celular e desktop.
+
 **Stack:** Next.js, React, TypeScript, Tailwind CSS, Supabase. [Acessar Fabiano](https://fabiano.pivasolutions.com.br)
 
 ### FMil
